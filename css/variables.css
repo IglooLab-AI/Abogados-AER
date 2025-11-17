@@ -76,7 +76,7 @@
     :root {
         --text-5xl: 2.5rem;  /* 40px */
         --text-4xl: 2rem;    /* 32px */
-        --container-padding: 1.5rem;
+        --container-padding: 1rem;
     }
 }
 
