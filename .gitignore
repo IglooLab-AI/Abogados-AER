@@ -1,0 +1,48 @@
+# Sistema Operativo
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Windows
+*.tmp
+*.bak
+*.swp
+~$*
+
+# Editores
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.vs/
+
+# Node modules (si llegaras a usar npm)
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Archivos temporales
+*.log
+*.cache
+.env
+.env.local
+
+# Carpetas de build (si usas preprocesadores)
+dist/
+build/
+.cache/
+
+# Archivos de respaldo
+*~
+*.orig
+
+# Archivos de desarrollo
+.sass-cache/
+*.map
