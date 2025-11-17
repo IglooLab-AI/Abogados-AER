@@ -6,6 +6,8 @@
     background: var(--color-primary);
     padding: var(--space-3xl) 0;
     color: var(--color-white);
+    overflow-x: hidden;
+    width: 100%;
 }
 
 /* Contact Grid */
@@ -14,6 +16,8 @@
     grid-template-columns: 1fr 1fr;
     gap: var(--space-3xl);
     align-items: start;
+    width: 100%;
+    max-width: 100%;
 }
 
 /* Contact Form Wrapper */
@@ -256,7 +260,14 @@
 /* Responsive */
 @media (max-width: 768px) {
     .contact {
-        padding: var(--space-2xl) 0;
+        padding: var(--space-2xl) var(--space-sm);
+        overflow-x: hidden;
+    }
+    
+    .contact .container {
+        padding-left: var(--space-md);
+        padding-right: var(--space-md);
+        max-width: 100%;
     }
     
     .contact-grid {
