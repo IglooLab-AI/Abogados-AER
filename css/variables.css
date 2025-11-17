@@ -4,12 +4,13 @@
 
 :root {
     /* Paleta de Colores */
-    --color-primary: #05112D;      /* Azul Oscuro Profundo */
-    --color-secondary: #DAB823;    /* Dorado */
-    --color-tertiary: #051164;     /* Azul Medio Oscuro */
-    --color-text: #3D3D3D;         /* Gris Carbón */
+    --color-primary: #420B20;      /* Granate Oscuro */
+    --color-secondary: #DB9366;    /* Cobre Rosado */
+    --color-tertiary: #404040;     /* Gris Oscuro */
+    --color-text: #404040;         /* Gris Oscuro */
     --color-white: #FFFFFF;
     --color-black: #000000;
+    --color-accent: #FCF6E0;       /* Crema Suave */
     
     /* Grises */
     --color-gray-50: #F9FAFB;
