@@ -32,10 +32,7 @@
 /* Logo */
 .navbar-logo {
     display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0;
-    line-height: 1;
+    align-items: center;
     transition: transform var(--transition-base);
 }
 
@@ -43,6 +40,14 @@
     transform: translateY(-2px);
 }
 
+.logo-image {
+    height: 50px;
+    width: auto;
+    max-width: 200px;
+    object-fit: contain;
+}
+
+/* Estilos antiguos del logo de texto - mantener por compatibilidad */
 .logo-text {
     font-family: var(--font-heading);
     font-size: 1.75rem;
@@ -249,6 +254,11 @@
 
 /* Responsive */
 @media (max-width: 768px) {
+    .logo-image {
+        height: 40px;
+        max-width: 150px;
+    }
+    
     .navbar-menu,
     .navbar-cta {
         display: none;
