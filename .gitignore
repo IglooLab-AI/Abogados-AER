@@ -46,3 +46,4 @@ build/
 # Archivos de desarrollo
 .sass-cache/
 *.map
+.vercel

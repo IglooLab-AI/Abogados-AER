@@ -179,6 +179,10 @@
         min-height: 500px;
     }
     
+    .hero-background {
+        background-position: 85% center;
+    }
+    
     .hero-title {
         font-size: var(--text-4xl);
         margin-bottom: var(--space-md);
